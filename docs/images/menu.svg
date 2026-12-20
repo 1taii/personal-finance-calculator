@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="527" height="260" viewBox="0 0 527 260" role="img" aria-label="Главное меню приложения">
+<title>Главное меню приложения</title>
+<rect width="527" height="260" fill="#0c0c0c"/>
+<rect width="527" height="32" fill="#202020"/>
+<text x="12" y="21" fill="#dcdcdc" font-size="13">Командная строка — python src/main.py</text>
+<g fill="#cccccc" font-size="14" font-family="Consolas, 'Courier New', monospace" xml:space="preserve" style="white-space: pre">
+<text x="14" y="60">C:\projects\personal-finance-calculator&gt;python src/main.py</text>
+<text x="14" y="80"> </text>
+<text x="14" y="100">=== Калькулятор личных финансов ===</text>
+<text x="14" y="120">1. Добавить операцию (доход или расход)</text>
+<text x="14" y="140">2. Показать все операции</text>
+<text x="14" y="160">3. Показать баланс</text>
+<text x="14" y="180">4. Статистика расходов по категориям</text>
+<text x="14" y="200">0. Выход</text>
+<text x="14" y="220"> </text>
+<text x="14" y="240">Выберите пункт меню: </text>
+</g>
+</svg>
