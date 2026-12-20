@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="552" height="440" viewBox="0 0 552 440" role="img" aria-label="Ввод новой операции">
+<title>Ввод новой операции</title>
+<rect width="552" height="440" fill="#0c0c0c"/>
+<rect width="552" height="32" fill="#202020"/>
+<text x="12" y="21" fill="#dcdcdc" font-size="13">Командная строка — python src/main.py</text>
+<g fill="#cccccc" font-size="14" font-family="Consolas, 'Courier New', monospace" xml:space="preserve" style="white-space: pre">
+<text x="14" y="60">C:\projects\personal-finance-calculator&gt;python src/main.py</text>
+<text x="14" y="80">Тип операции: 1. Доход  2. Расход</text>
+<text x="14" y="100">Ваш выбор: 2</text>
+<text x="14" y="120">Сумма: abc</text>
+<text x="14" y="140">  Введите число, например 1500 или 250.50</text>
+<text x="14" y="160">Сумма: 1250,50</text>
+<text x="14" y="180">Выберите категорию:</text>
+<text x="14" y="200">  1. Зарплата</text>
+<text x="14" y="220">  2. Подработка</text>
+<text x="14" y="240">  3. Продукты</text>
+<text x="14" y="260">  4. Транспорт</text>
+<text x="14" y="280">  5. Жильё</text>
+<text x="14" y="300">  6. Развлечения</text>
+<text x="14" y="320">  7. Здоровье</text>
+<text x="14" y="340">  8. Другое</text>
+<text x="14" y="360">  0. Своя категория</text>
+<text x="14" y="380">Номер категории [1-8]: 3</text>
+<text x="14" y="400">Дата (ГГГГ-ММ-ДД или ДД.ММ.ГГГГ, пусто — сегодня): 20.12.2026</text>
+<text x="14" y="420">Операция сохранена: Расход 1250.50 — Продукты (2026-12-20)</text>
+</g>
+</svg>
