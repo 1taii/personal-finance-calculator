@@ -1,8 +1,10 @@
-"""Модель финансовой операции.
+"""Модель финансовой операции и её хранение в JSON-файле.
 
 Операция — одна запись о доходе или расходе: тип, сумма, категория и дата.
 """
 
+import json
+import os
 from dataclasses import asdict, dataclass
 from datetime import datetime
 
@@ -55,3 +57,39 @@ class Operation:
         """Создаёт операцию из словаря, прочитанного из JSON."""
         return cls(type=data["type"], amount=data["amount"],
                    category=data["category"], date=data["date"])
+
+
+class FinanceStorage:
+    """Хранилище операций: список Operation, сохраняемый в JSON-файл."""
+
+    def __init__(self, file_path="data/operations.json"):
+        self.file_path = file_path
+        self.operations = []
+        self.load()
+
+    def load(self):
+        """Загружает операции из файла. Если файла нет, список остаётся пустым."""
+        if not os.path.exists(self.file_path):
+            self.operations = []
+            return
+        with open(self.file_path, "r", encoding="utf-8") as file:
+            data = json.load(file)
+        self.operations = [Operation.from_dict(item) for item in data]
+
+    def save(self):
+        """Сохраняет все операции в файл в формате JSON."""
+        directory = os.path.dirname(self.file_path)
+        if directory:
+            os.makedirs(directory, exist_ok=True)
+        with open(self.file_path, "w", encoding="utf-8") as file:
+            json.dump([operation.to_dict() for operation in self.operations],
+                      file, ensure_ascii=False, indent=2)
+
+    def add(self, operation):
+        """Добавляет операцию в список и сразу сохраняет файл."""
+        self.operations.append(operation)
+        self.save()
+
+    def get_all(self):
+        """Возвращает список всех операций."""
+        return self.operations
